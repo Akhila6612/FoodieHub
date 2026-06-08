@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodieHub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #ff5722;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+        }
+
+        .card h3 {
+            text-align: center;
+        }
+
+        .card p {
+            text-align: center;
+            font-size: 18px;
+            color: green;
+        }
+
+        .btn {
+            display: block;
+            width: 80%;
+            margin: 10px auto 20px;
+            padding: 10px;
+            background: #ff5722;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #e64a19;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍔 FoodieHub Online Food Ordering</h1>
+    <p>Order Your Favourite Food</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>₹299</p>
+        <form action="/addToCart" method="post">
+            <input type="hidden" name="foodName" value="Pizza">
+            <input type="hidden" name="price" value="299">
+
+            <button class="btn" type="submit">
+                Add To Cart
+            </button>
+        </form>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add" alt="Burger">
+        <h3>Burger</h3>
+        <p>₹149</p>
+        <form action="/addToCart" method="post">
+            <input type="hidden" name="foodName" value="Burger">
+            <input type="hidden" name="price" value="149">
+
+            <button class="btn" type="submit">
+                Add To Cart
+            </button>
+        </form>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a" alt="Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>₹249</p>
+        <form action="/addToCart" method="post">
+            <input type="hidden" name="foodName" value="Chicken Biryani">
+            <input type="hidden" name="price" value="249">
+
+            <button class="btn" type="submit">
+                Add To Cart
+            </button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
