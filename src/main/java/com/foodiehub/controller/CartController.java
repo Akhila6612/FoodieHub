@@ -36,4 +36,9 @@ public class CartController {
     public String placeOrder() {
         return "order";
     }
+    @PostMapping("/cancelOrder")
+    public String cancelOrder() {
+        cartRepository.deleteAll();   // Cart lo unna items anni delete chestundi
+        return "redirect:/";
+    }
 }
